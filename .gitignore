@@ -1,0 +1,23 @@
+# Arduino build files
+build/
+*.hex
+*.elf
+*.bin
+
+# IDE files
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Compiled Object files
+*.o
+*.obj
+
+# Libraries (if using local copies)
+libraries/
+
+# Logs
+*.log
